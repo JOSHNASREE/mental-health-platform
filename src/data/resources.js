@@ -1,0 +1,38 @@
+export const resources = [
+  {
+    id: 1,
+    title: 'Understanding Anxiety',
+    description: 'An article that explains the symptoms and causes of anxiety.',
+    type: 'article',
+    url: '#',
+    tags: ['anxiety', 'mental health'],
+    isHelpful: false,
+  },
+  {
+    id: 2,
+    title: 'Mindfulness Meditation',
+    description: 'A guided meditation video to help you relax and de-stress.',
+    type: 'video',
+    url: '#',
+    tags: ['meditation', 'mindfulness', 'stress'],
+    isHelpful: false,
+  },
+  {
+    id: 3,
+    title: 'Coping with Exam Stress',
+    description: 'Tips and techniques for managing stress during exam periods.',
+    type: 'article',
+    url: '#',
+    tags: ['stress', 'exams', 'academic'],
+    isHelpful: false,
+  },
+  {
+    id: 4,
+    title: 'The Importance of Sleep',
+    description: 'An infographic on how sleep affects mental health.',
+    type: 'infographic',
+    url: '#',
+    tags: ['sleep', 'mental health'],
+    isHelpful: false,
+  },
+];
